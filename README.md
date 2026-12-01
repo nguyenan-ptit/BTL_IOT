@@ -10,7 +10,7 @@ Repository nhóm gồm firmware ESP8266 cho hai node, backend FastAPI dùng MySQ
 | --- | --- |
 | `firmware/node_full/` | Firmware V7, telemetry schema 6, cài Wi-Fi và chỉnh ngưỡng/thử đầu ra |
 | `tests/firmware/usb_stability_test/`, `tests/firmware/ds18b20_test/`, `tests/firmware/mq2_test/` | Sketch thử riêng giữ lại từ gói P1 |
-| `hardware/` | Bảng chân, sơ đồ dây, danh sách linh kiện và nơi bổ sung ảnh prototype thật |
+| `hardware/` | [Bảng chân và sơ đồ nối dây](hardware/wiring.md), [danh sách linh kiện](hardware/bom.md) và [ảnh mạch thực tế của node11](hardware/images/README.md) |
 | `docs/` | Bàn giao, hợp đồng MQTT hiện tại, tình trạng kiểm tra và tài liệu P1 lịch sử |
 | `examples/` | Telemetry/lệnh/ACK mô phỏng theo hợp đồng MQTT hiện tại |
 | `tests/` | Kiểm tra native C++, hướng dẫn biên dịch và kịch bản kiểm tra phần cứng |
