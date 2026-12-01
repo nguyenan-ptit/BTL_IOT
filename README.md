@@ -2,7 +2,7 @@
 
 Repository nhóm gồm firmware ESP8266 cho hai node, backend FastAPI dùng MySQL và frontend React. Backend đã nhận telemetry thật qua EMQX Cloud và lưu MySQL trong buổi kiểm thử local. Frontend dùng API FastAPI để đăng nhập, xem dữ liệu và quản lý thiết bị. Xem [hướng dẫn FOTA](docs/OTA_CONTRACT.md) để tạo, ký và tải lên bản firmware cho từng node.
 
-**Nguyễn Văn An** phụ trách phần cứng, firmware ESP8266, cập nhật firmware qua mạng (FOTA), kết nối MQTT trên node và kiểm thử đầu ra. **Đặng Kỳ Vĩ** phụ trách backend, đăng nhập, xác thực và phân quyền. **Vũ Thành Nguyên** phụ trách frontend React, tích hợp API và cơ sở dữ liệu. Xem [bàn giao hiện tại](docs/HANDOVER.md) và [trạng thái kiểm thử backend](docs/LONG_IMPLEMENTATION_STATUS.md).
+**Nguyễn Văn An** phụ trách phần cứng, firmware ESP8266, cập nhật firmware qua mạng (FOTA), kết nối MQTT trên node và kiểm thử đầu ra. **Đặng Kỳ Vĩ** phụ trách backend, đăng nhập, xác thực và phân quyền. **Vũ Thành Nguyên** phụ trách frontend React, tích hợp API và cơ sở dữ liệu. Xem [trạng thái kiểm thử backend](docs/LONG_IMPLEMENTATION_STATUS.md).
 
 ## Nội dung và điểm bàn giao
 
@@ -26,11 +26,11 @@ DS18B20 / MQ-2 / Flame → ESP8266 → đèn/còi tại chỗ
 
 Luồng ESP node01/node02 → EMQX → FastAPI → MySQL đã được quan sát trong buổi test local. Trạng thái này không xác nhận đầy đủ đầu ra còi/LED, phân quyền topic trên broker hoặc hệ thống đã được triển khai công khai. Không dùng số đo mới trong SQL để kết luận tài khoản MQTT đã được BE cấp/thu hồi thành công.
 
-Tài liệu `docs/telemetry-contract.md` và `docs/progress.md` giữ lại mốc P1 ngày 26/10/2026. Khi tích hợp firmware hiện tại, dùng [MQTT_CONTRACT](docs/MQTT_CONTRACT.md), [JSON mẫu mới](examples/README.md) và [TEST_STATUS](docs/TEST_STATUS.md).
+Khi tích hợp firmware hiện tại, dùng [MQTT_CONTRACT](docs/MQTT_CONTRACT.md), [JSON mẫu mới](examples/README.md) và [TEST_STATUS](docs/TEST_STATUS.md).
 
 ## Bắt đầu
 
-1. Đọc [bàn giao nhóm](docs/HANDOVER.md), [sơ đồ dây](hardware/wiring.md), [sơ đồ chân hiện tại](docs/PINOUT.md) và [hợp đồng MQTT](docs/MQTT_CONTRACT.md). Ngắt mọi nguồn khi thay dây; nhánh D1 dành cho giám sát nguồn Flame 3V3.
+1. Đọc [sơ đồ dây](hardware/wiring.md), [sơ đồ chân hiện tại](docs/PINOUT.md) và [hợp đồng MQTT](docs/MQTT_CONTRACT.md). Ngắt mọi nguồn khi thay dây; nhánh D1 dành cho giám sát nguồn Flame 3V3.
 2. Giữ toàn bộ thư mục `firmware/node_full` khi biên dịch. Tạo cấu hình riêng từ mẫu:
 
    ```powershell

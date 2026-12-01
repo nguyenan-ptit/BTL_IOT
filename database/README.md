@@ -1,6 +1,6 @@
 # Database — MySQL
 
-[init.sql](init.sql) là nguồn schema duy nhất. Backend dùng PyMySQL; không dùng SQLite trong vận hành. Yêu cầu MySQL 5.7.8+ với InnoDB/utf8mb4 và JSON; bản đã kiểm thử ghi trong [trạng thái triển khai](../docs/LONG_IMPLEMENTATION_STATUS.md).
+[init.sql](init.sql) là nguồn schema duy nhất. Backend dùng PyMySQL; không dùng SQLite trong vận hành. Yêu cầu MySQL 5.7.8+ với InnoDB/utf8mb4 và JSON.
 
 ## Database mới
 
@@ -17,7 +17,7 @@ SOURCE database/test_data.sql;
 
 init.sql tạo các bảng registry, history, lệnh, audit, MQTT và OTA. Không chạy lại init.sql trên DB đã có bảng. Không xóa DB vận hành để nâng cấp.
 
-seed_demo.sql tạo node01/node02 active/active để thử ingestion, nhưng mqtt_sync_status vẫn unknown: dữ liệu mẫu không chứng minh broker đã cấp tài khoản. test_data.sql dùng admin=1001, owner=1002, tenant=1003, phòng T-OWN. Các tài khoản mẫu locked và hash không phải mật khẩu thật; người 3 chuẩn bị tài khoản đăng nhập trước khi chạy smoke test với token thật.
+seed_demo.sql tạo node01/node02 active/active để thử ingestion, nhưng mqtt_sync_status vẫn unknown: dữ liệu mẫu không chứng minh broker đã cấp tài khoản. test_data.sql dùng admin=1001, owner=1002, tenant=1003, phòng T-OWN. Các tài khoản mẫu locked và hash không phải mật khẩu thật. Cần chuẩn bị tài khoản đăng nhập trước khi chạy smoke test với token thật.
 
 ## Nâng cấp database cũ
 

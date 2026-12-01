@@ -213,8 +213,6 @@ class OtaUpdate {
       mqttPaused = true;
       mqtt.disconnect();
     }
-    Serial.printf("OTA HTTPS begin: %lu bytes, free_heap=%lu\n",
-                  static_cast<unsigned long>(size), static_cast<unsigned long>(ESP.getFreeHeap()));
     https.setTimeout(3000);
     http.setTimeout(3000);
     http.useHTTP10(true);
@@ -222,6 +220,9 @@ class OtaUpdate {
     if (!http.begin(https, url)) return fail("download_failed");
     const char* headers[] = {"Transfer-Encoding", "Content-Encoding"};
     http.collectHeaders(headers, 2);
+    Serial.printf("OTA HTTPS begin: %lu bytes, free_heap=%lu, max_free_block=%lu\n",
+                  static_cast<unsigned long>(size), static_cast<unsigned long>(ESP.getFreeHeap()),
+                  static_cast<unsigned long>(ESP.getMaxFreeBlockSize()));
     const int response = http.GET();
     url[0] = 0;
     Serial.printf("OTA HTTPS result=%d, TLS error=%d\n", response, response < 0 ? https.getLastSSLError() : 0);

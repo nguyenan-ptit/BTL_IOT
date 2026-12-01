@@ -59,4 +59,4 @@ Trước khi viết phần lưu DB, dùng một MQTT client có xác minh TLS đ
 
 Hiện đã có kiểm tra native và biên dịch với cấu hình mô phỏng; cần broker thật, CA thực tế và từng ESP để hoàn tất các mục trên. Chứng chỉ công khai dùng để biên dịch thử không thay thế CA của deployment.
 
-[Về README](../README.md) · [Bàn giao](HANDOVER.md) · [Bằng chứng kiểm tra](TEST_STATUS.md)
+[Về README](../README.md) · [Bằng chứng kiểm tra](TEST_STATUS.md)

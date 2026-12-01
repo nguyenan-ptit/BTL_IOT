@@ -1,6 +1,6 @@
 # Trạng thái triển khai và kiểm thử backend
 
-Các bảng và kết quả kiểm thử ghi lại mốc 07/11/2026. Ở mốc này, backend đã dùng MySQL và nhận telemetry thật trên DB thử cục bộ. Để chạy bản hiện tại, xem [hướng dẫn Windows](RUN_BACKEND_WINDOWS.md) và [tóm tắt bàn giao](HANDOVER_SUMMARY.md).
+Các bảng và kết quả kiểm thử ghi lại mốc 07/11/2026. Ở mốc này, backend đã dùng MySQL và nhận telemetry thật trên DB thử cục bộ. Để chạy bản hiện tại, xem [hướng dẫn Windows](RUN_BACKEND_WINDOWS.md).
 
 ## Đối chiếu phạm vi
 

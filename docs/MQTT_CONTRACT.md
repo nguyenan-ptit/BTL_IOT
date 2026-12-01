@@ -1,6 +1,6 @@
 # Hợp đồng MQTT của firmware
 
-Tài liệu này mô tả hợp đồng firmware ESP và dữ liệu mẫu. Backend FastAPI nhận MQTT, kiểm tra schema 6, lưu MySQL và cung cấp API có xác thực cho frontend. Telemetry từ node01/node02 qua EMQX Cloud đã được quan sát trong buổi test local. Xem [bàn giao](HANDOVER.md) và [trạng thái kiểm thử](LONG_IMPLEMENTATION_STATUS.md). Các [tệp JSON mẫu](../examples/README.md) chứa dữ liệu mô phỏng.
+Tài liệu này mô tả hợp đồng firmware ESP và dữ liệu mẫu. Backend FastAPI nhận MQTT, kiểm tra schema 6, lưu MySQL và cung cấp API có xác thực cho frontend. Telemetry từ node01/node02 qua EMQX Cloud đã được quan sát trong buổi test local. Xem [trạng thái kiểm thử](LONG_IMPLEMENTATION_STATUS.md). Các [tệp JSON mẫu](../examples/README.md) chứa dữ liệu mô phỏng.
 
 ## 1. Topic, định danh và kênh truyền
 
@@ -147,4 +147,4 @@ Responder nên chỉ quảng bá khi phía nhận đã kết nối và đăng k�
 
 Discovery không đổi Wi-Fi, không sửa config.h và không tự nạp chương trình. Mạng khách/hotspot cách ly, firewall hoặc VPN chọn sai tuyến có thể chặn UDP. Trong chế độ LAN, nếu không tìm được thì MQTT_HOST phải là IPv4 dự phòng đúng. HMAC discovery xác thực thông tin broker LAN, không mã hóa TCP MQTT trong chế độ đó; cloud TLS dùng đường kết nối riêng được mô tả ở mục 1 và [CLOUD_MQTT](CLOUD_MQTT.md).
 
-[Về README](../README.md) · [Bàn giao](HANDOVER.md) · [Kiểm tra](TEST_STATUS.md)
+[Về README](../README.md) · [Kiểm tra](TEST_STATUS.md)

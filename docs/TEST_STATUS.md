@@ -64,6 +64,6 @@
 
 ## Nghiệm thu firmware và backend theo node
 
-Lập biên bản theo từng ID cho telemetry/topic, mất mạng/phục hồi, đổi/lưu ngưỡng, thử/stop đầu ra, ưu tiên cảnh báo và lỗi cảm biến; xem [HANDOVER](HANDOVER.md). ACK và kết quả mô phỏng chỉ xác nhận phần mềm trong phạm vi đã kiểm tra, không thay việc nghe còi/nhìn LED hoặc kiểm tra dây/nguồn.
+Lập biên bản theo từng ID cho telemetry/topic, mất mạng/phục hồi, đổi/lưu ngưỡng, thử/stop đầu ra, ưu tiên cảnh báo và lỗi cảm biến. Xem [các ca kiểm thử phần cứng](../tests/hardware-test-cases.md). ACK và kết quả mô phỏng chỉ xác nhận phần mềm trong phạm vi đã kiểm tra, không thay việc nghe còi/nhìn LED hoặc kiểm tra dây/nguồn.
 
 Các [JSON trong examples](../examples/README.md) là MÔ PHỎNG được kiểm tra theo schema hiện có; không phải log hoạt động, không phải dữ liệu nghiệm thu thật và không tự gửi tới thiết bị.

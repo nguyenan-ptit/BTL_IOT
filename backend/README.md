@@ -2,7 +2,7 @@
 
 Backend nhận telemetry từ ESP, lưu MySQL và cung cấp API có xác thực để quản lý thiết bị, đọc dữ liệu và điều khiển. Xem [hợp đồng API và EMQX](../docs/LONG_API.md), [nâng cấp database](../database/README.md) và [kết quả kiểm thử](../docs/LONG_IMPLEMENTATION_STATUS.md).
 
-Người nhận chạy trên Windows CMD nên xem [hướng dẫn cài đặt](../docs/RUN_BACKEND_WINDOWS.md) để tạo database và tài khoản thử, cấu hình MQTT TLS và đặt JWT_SECRET. Xem [phân công và các mục nghiệm thu](../docs/HANDOVER.md) hoặc [bản tóm tắt](../docs/HANDOVER_SUMMARY.md).
+Người nhận chạy trên Windows CMD nên xem [hướng dẫn cài đặt](../docs/RUN_BACKEND_WINDOWS.md) để tạo database và tài khoản thử, cấu hình MQTT TLS và đặt JWT_SECRET.
 
 ## Chuẩn bị và chạy
 
